@@ -33,4 +33,3 @@ experiments/**/*.safetensors
 
 # OS / editor
 .DS_Store
-.vscode
