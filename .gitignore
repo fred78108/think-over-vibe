@@ -33,3 +33,6 @@ experiments/**/*.safetensors
 
 # OS / editor
 .DS_Store
+
+# Datasets
+data/
