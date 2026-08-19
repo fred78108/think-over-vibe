@@ -10,7 +10,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
-notebooks = ["jupyterlab", "ipykernel", "matplotlib", "pandas", "datasets"]
+notebooks = ["jupyterlab", "ipykernel", "matplotlib", "pandas", "datasets", "textstat"]
 experiments = [
     "torch",
     "transformers",
