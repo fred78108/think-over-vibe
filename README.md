@@ -35,7 +35,9 @@ pytest
 
 ## Status
 
-Early days — this is scaffolding more than substance right now. Expect things to move, break, and reshape as the posts get written. Follow along at [chaosbyderf.com](https://chaosbyderf.com) if you want the narrative version.
+Early days — this is scaffolding more than substance right now. Expect things to move, break, and reshape as the post get written for [chaosbyderf.com](https://chaosbyderf.com).
+
+- Completed preliminary dataset exploration. See the dataset.ipynb in notebooks.
 
 ## License
 
