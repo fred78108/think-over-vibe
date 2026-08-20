@@ -10,7 +10,17 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
-notebooks = ["jupyterlab", "ipykernel", "matplotlib", "pandas", "datasets", "textstat"]
+notebooks = [
+    "jupyterlab",
+    "ipykernel",
+    "matplotlib",
+    "seaborn",
+    "pandas",
+    "datasets",
+    "textstat",
+    "spacy",
+    "scikit-learn",
+]
 experiments = [
     "torch",
     "transformers",
@@ -25,7 +35,7 @@ dev = ["ruff", "pytest", "pytest-cov"]
 packages = ["src/tov"]
 
 [tool.ruff]
-line-length = 100
+line-length = 79
 target-version = "py312"
 src = ["src"]
 extend-exclude = ["notebooks", "experiments"]
@@ -48,6 +58,14 @@ ignore = [
 
 [tool.ruff.lint.isort]
 known-first-party = ["tov"]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = [
+    "F401", # unused import (re-exports)
+    "F403", # star import used
+    "F405", # may be undefined from star imports
+    "E402", # module level import not at top of file
+]
 
 [tool.ruff.format]
 quote-style = "double"
